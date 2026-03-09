@@ -1,4 +1,6 @@
 <Solution>
+  <Project Path="ShiftTracker.Application/ShiftTracker.Application.csproj" />
   <Project Path="ShiftTracker.Domain/ShiftTracker.Domain.csproj" />
+  <Project Path="ShiftTracker.Infrastructure/ShiftTracker.Infrastructure.csproj" />
   <Project Path="ShiftTracker.UI/ShiftTracker.UI.csproj" />
 </Solution>
